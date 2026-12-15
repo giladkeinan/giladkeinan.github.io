@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giladkeinan.github.io/MRFPS-Examples/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-Glossary/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-Human-Actions/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-In-Depth/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-Ontology-App/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-Piliot-Ontology/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS-Tools-Map/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS_-_-_CHATGPT/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS_Economic_HTML_by_ChatGPT/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS_HORI_Interactive_Site/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFPS_How_It_Works_Site_CHATGPT_Enhanced/sitemap.xml
+Sitemap: https://giladkeinan.github.io/MRFSP-Course1/sitemap.xml
+Sitemap: https://giladkeinan.github.io/ProActive_AI_Agents/sitemap.xml
+Sitemap: https://giladkeinan.github.io/The_Damage_Caused_by_Unpreparedness_BY_Claude/sitemap.xml
+Sitemap: https://giladkeinan.github.io/evacuation-graph/sitemap.xml
+Sitemap: https://giladkeinan.github.io/mrfps-site/sitemap.xml
+Sitemap: https://giladkeinan.github.io/mrfps_ai_now_by_CHATGPT/sitemap.xml
